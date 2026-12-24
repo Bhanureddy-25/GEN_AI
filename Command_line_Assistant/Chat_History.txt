@@ -1,0 +1,33 @@
+Question:exit
+Answer:Sure! If you have any more questions later, feel free to come back. Have a great day!
+Question:cls
+Answer:Sure!  
+- **Windows Command Prompt / PowerShell:** type `cls` and press **Enter** – the screen will clear.  
+- **macOS / Linux Terminal:** type `clear` (or `Ctrl+L`) and press **Enter** – the screen will clear.  
+
+If you’re in a different environment (e.g., a web chat), just let me know what you’re using and I’ll help you clear it.
+Question:exit
+Answer:Sure, goodbye!
+Question:Exit
+Answer:Sure! If you need anything else later, just let me know. Have a great day!
+Question:hi
+Answer:Hello! 👋 How can I help you today?
+Question:exit
+Answer:Sure thing! If you have any more questions later, feel free to come back. Have a great day!
+Question:exit
+Answer:Sure thing! If you ever need help again, just let me know. Have a great day!
+Question:cls
+Answer:Sure, clearing the screen…
+Question:how is the weather today
+Answer:I’m sorry, but I don’t have access to real‑time data, so I can’t tell you the exact weather for today.  
+Here are a few quick ways you can find out:
+
+| Method | How to use it |
+|--------|---------------|
+| **Weather app on your phone** | Open the built‑in Weather app (iOS) or Google Weather (Android). It shows the current temperature, conditions, and forecast. |
+| **Web search** | Type “weather in [your city]” into Google, Bing, or another search engine. The results box usually displays the current temperature, sky condition, and a short forecast. |
+| **Voice assistants** | Ask Siri, Google Assistant, or Alexa “What’s the weather today?” |
+| **Local news** | Check your local news station’s website or TV channel for a weather segment. |
+| **Weather websites** | Visit sites like Weather.com, AccuWeather, or the National Weather Service (weather.gov for the U.S.). |
+
+If you tell me your city or zip code, I can give you a general idea of what the weather is typically like in that area right now (e.g., “It’s usually around 70 °F and partly cloudy in late April in New York City”).
