@@ -1,0 +1,5 @@
+.env 
+**/.env 
+bhanu/ 
+**/bhanu/ 
+__pycache__/
